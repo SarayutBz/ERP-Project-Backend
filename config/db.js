@@ -1,5 +1,5 @@
 const mysql = require('mysql2/promise');
-require('dontenv').config();
+require('dotenv').config(); 
 
 
 const pool = mysql.createPool({
